@@ -11,6 +11,18 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'conceitos',
+    loadChildren: () => import('./pages/conceitos/conceitos.module').then( m => m.ConceitosPageModule)
+  },
+  {
+    path: 'dispositivos',
+    loadChildren: () => import('./pages/dispositivos/dispositivos.module').then( m => m.DispositivosPageModule)
+  },
+  {
+    path: 'aplicacoes',
+    loadChildren: () => import('./pages/aplicacoes/aplicacoes.module').then( m => m.AplicacoesPageModule)
+  },
 ];
 
 @NgModule({

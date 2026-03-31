@@ -25,3 +25,86 @@
 #container a {
   text-decoration: none;
 }
+
+.header-center {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+ion-title {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 28px;
+  line-height: 32px;
+  font-weight: 350;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+ion-toolbar {
+  --min-height: 100px;
+  --padding-top: 20px;
+  --padding-bottom: 20px;
+  --background: #cfecfd;
+}
+
+ion-breadcrumb {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 18px;
+  line-height: 22px;
+  --font-weight: 350;
+}
+
+ion-breadcrumb.breadcrumb-active {
+ --font-weight: 350 !important;
+ font-weight: 350 !important;
+}
+
+.hero-section {
+  text-align:center;
+  padding: 60px 20px;
+  background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+    url('/assets/iot.png') no-repeat center center / cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+
+h1 {
+  font-weight: 700;
+  color: #222;
+}
+P {
+  color: #666;
+}
+}
+
+.section-title {
+  margin-left: 10px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.intro-card {
+  margin: 10px 5px;
+  --box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.classe-padrao {
+  height: 100%;
+  text-align:center;
+  border-radius: 16px;
+  --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+
+  &:active {
+    transform: scale(0.98);
+  }
+  ion-card-title {
+    margin-top: 10px;
+   font-weight: 600;
+  }
+  
+}

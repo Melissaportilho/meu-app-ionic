@@ -1,0 +1,53 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Conceitos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding"site>
+  <ion-accordion-group>
+  <ion-accordion value="first">
+    <ion-item slot="header">
+      <ion-label>O que é IoT?</ion-label>
+    </ion-item>
+    <div class="ion-padding" slot="content">
+      <p>A Internet das Coisas (Internet of Things) é o conceito de conectar objetos do dia a dia à internet. Esses objetos não são apenas computadores ou celulares, mas sim qualquer coisa: desde uma lâmpada ou uma geladeira até sensores industriais gigantescos. O objetivo é permitir que esses itens coletem dados e se comuniquem, tornando o ambiente ao nosso redor mais inteligente e automatizado.</p>
+    </div>
+  </ion-accordion>
+  <ion-accordion value="second">
+    <ion-item slot="header">
+      <ion-label>Como funciona a arquitetura básica?</ion-label>
+    </ion-item>
+    <div class="ion-padding" slot="content">
+      <p>O funcionamento da IoT baseia-se em um ciclo de três etapas:</p> 
+      <ul>
+        <li>1. Coleta: Sensores captam informações do mundo real (como temperatura, movimento ou umidade).</li>
+        <li>2. Transmissão: Esses dados são enviados para a "nuvem" (internet) via Wi-Fi, Bluetooth ou Redes Móveis.</li>
+        <li>3. Processamento e Ação: Um software analisa os dados e toma uma decisão, como enviar um alerta para o seu celular ou desligar um motor automaticamente.</li>
+      </ul>
+    </div>
+  </ion-accordion>
+  <ion-accordion value="third">
+    <ion-item slot="header">
+      <ion-label>História e evolução</ion-label>
+    </ion-item>
+    <div class="ion-padding" slot="content">
+      <p>Embora pareça algo muito novo, o conceito começou a ganhar força em 1982, com uma máquina de Coca-Cola conectada na universidade Carnegie Mellon que avisava se as bebidas estavam geladas. Porém, o termo "Internet das Coisas" só foi criado em 1999 por Kevin Ashton. Hoje, com a chegada do 5G e a miniaturização dos chips, a IoT evoluiu de simples curiosidade para uma tecnologia essencial em hospitais, fazendas e cidades inteligentes.</p>
+    </div>
+  </ion-accordion>
+  <ion-accordion value="fourth">
+    <ion-item slot="header">
+      <ion-label>Pilares da conectividade</ion-label>
+    </ion-item>
+    <div class="ion-padding" slot="content">
+      <ul>
+        <li>Redes de Curto Alcance: Bluetooth e Zigbee (comuns em casas inteligentes).</li>
+        <li>Wi-Fi: A forma mais popular para conectar dispositivos domésticos.</li>
+        <li>LPWAN (como LoRa): Usadas para enviar dados a quilômetros de distância gastando pouquíssima bateria.</li>
+        <li>Protocolos: O "idioma" mais usado na IoT é o MQTT, um protocolo leve que garante que a mensagem chegue mesmo com internet instável.</li>
+      </ul>
+    </div>
+  </ion-accordion>
+  
+</ion-accordion-group>
+</ion-content>

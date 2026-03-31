@@ -1,0 +1,106 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Dispositivos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+
+    <ion-content class="ion-padding">
+  <ion-grid>
+    <ion-row>
+      
+      <ion-col size="12" size-md="6">
+        <ion-card class="dispositivo-card card-cerebro">
+          <ion-card-header>
+            <ion-card-subtitle>O "Cérebro"</ion-card-subtitle>
+            <ion-card-title>1. Microcontroladores</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            <p class="resumo">São as placas que processam as informações e se conectam à rede.</p>
+            <ion-list lines="none">
+              <ion-item>
+                <ion-label><strong>Arduino:</strong> A porta de entrada para iniciantes. Robusto e com comunidade gigante.</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>ESP32 / ESP8266:</strong> Os reis da IoT. Já vêm com Wi-Fi e Bluetooth integrados.</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>Raspberry Pi:</strong> Um computador completo para projetos pesados e servidores.</ion-label>
+              </ion-item>
+            </ion-list>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+      <ion-col size="12" size-md="6">
+        <ion-card class="dispositivo-card card-sentidos">
+          <ion-card-header>
+            <ion-card-subtitle>Os "Sentidos"</ion-card-subtitle>
+            <ion-card-title>2. Sensores</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            <p class="resumo">Dispositivos que captam dados do ambiente.</p>
+            <ion-list lines="none">
+              <ion-item>
+                <ion-label><strong>DHT11/DHT22:</strong> Medem temperatura e umidade.</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>LDR:</strong> Sensor de luminosidade (saber se a luz está acesa).</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>HC-SR04:</strong> Sensor ultrassônico para medir distâncias.</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>PIR:</strong> Sensor de movimento.</ion-label>
+              </ion-item>
+            </ion-list>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+      <ion-col size="12" size-md="6">
+        <ion-card class="dispositivo-card card-acao">
+          <ion-card-header>
+            <ion-card-subtitle>A "Ação"</ion-card-subtitle>
+            <ion-card-title>3. Atuadores</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            <p class="resumo">Componentes que fazem algo físico acontecer após o processamento.</p>
+            <ion-list lines="none">
+              <ion-item>
+                <ion-label><strong>Relés:</strong> Permitem ligar e desligar lâmpadas ou eletrodomésticos reais.</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>Servomotores:</strong> Para abrir trincas de portas ou mover braços robóticos.</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>Displays OLED/LCD:</strong> Para mostrar informações visualmente.</ion-label>
+              </ion-item>
+            </ion-list>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+      <ion-col size="12" size-md="6">
+        <ion-card class="dispositivo-card card-conexao">
+          <ion-card-header>
+            <ion-card-subtitle>Ponte para a Nuvem</ion-card-subtitle>
+            <ion-card-title>4. Gateways e Conectividade</ion-card-title>
+          </ion-card-header>
+          <ion-card-content>
+            <p class="resumo">O que ajuda o dispositivo a chegar na internet.</p>
+            <ion-list lines="none">
+              <ion-item>
+                <ion-label><strong>Módulos LoRa:</strong> Para comunicação a longas distâncias (quilômetros).</ion-label>
+              </ion-item>
+              <ion-item>
+                <ion-label><strong>Módulos GSM:</strong> Para usar chip de celular (4G/5G) onde não há Wi-Fi.</ion-label>
+              </ion-item>
+            </ion-list>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+</ion-content>
